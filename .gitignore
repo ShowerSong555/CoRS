@@ -1,0 +1,12 @@
+wandb/
+validations/
+gifs/
+__pycache__/
+make_map_yaml.py
+summaries/
+README - old.md
+models/full_models.zip
+*.pyc
+local_model/
+od_mstar3/build/
+*.so
